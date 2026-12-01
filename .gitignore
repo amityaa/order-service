@@ -1,0 +1,9 @@
+# Local credentials
+.env
+
+# Maven build output
+target/
+
+# Local IntelliJ configuration
+.idea/
+*.iml
