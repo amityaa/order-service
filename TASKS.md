@@ -12,14 +12,15 @@ Run PostgreSQL locally through Docker Compose, with Spring Boot running separate
 - `AGENTS.md` creation.
 - `TASKS.md` creation.
 - `README.md` creation.
+- Local PostgreSQL configuration with Docker Compose, a persistent volume, a health check, and local credentials excluded from Git.
+
+### Manually verified by the project owner
+
+- PostgreSQL starts through Docker Compose and reports healthy.
+- A SQL query succeeds inside the PostgreSQL container.
+- IntelliJ connects from Windows using the database credentials.
+- A row in `persistence_check` survives `docker compose down` followed by `docker compose up -d`.
 
 ## Next task
 
-- Configure local PostgreSQL with Docker Compose, a persistent volume, a health check, and local credentials excluded from Git.
-
-## Remaining tasks
-
-Perform each task individually when requested.
-
-- Verify database startup and connectivity.
-- Verify data survives container recreation.
+- Inspect the dependencies and propose the smallest change to connect Spring Boot to PostgreSQL. Stop after the proposal.
