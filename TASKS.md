@@ -4,6 +4,10 @@
 
  Map the existing orders table with JPA and implement order persistence.
 
+## Local links
+
+- [Swagger UI](http://localhost:8080/swagger-ui/index.html)
+
 ## Completed
 
 - Repository inspection.
@@ -21,6 +25,7 @@
 - Added a Spring Data JPA repository for `Order` with a UUID ID type.
 - Added an opt-in PostgreSQL integration test for saving and retrieving an `Order` by UUID.
 - Implemented `POST /orders` and added Swagger UI support.
+- Implemented `GET /orders/{id}`.
 
 ### Manually verified by the project owner
 
@@ -37,11 +42,8 @@
 - Spring found one JPA repository and the application started successfully.
 - The PostgreSQL integration test passed in IntelliJ, verifying that an `Order` can be saved and retrieved by UUID.
 - Verified `POST /orders` in Swagger UI and confirmed the created row in PostgreSQL.
+- Verified that `GET /orders/{id}` returns the correct order in Swagger UI.
 
 ## Migration rule
 
 Applied Flyway migrations must remain unchanged. Make future schema changes in a new versioned migration.
-
-## Next task
-
-Propose `GET /orders/{id}`. Stop after the proposal.
