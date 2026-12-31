@@ -42,4 +42,28 @@ public class Order {
 		this.status = "CREATED";
 		this.createdAt = Instant.now();
 	}
+
+	public UUID getId() {
+		return id;
+	}
+
+	public String getProductCode() {
+		return productCode;
+	}
+
+	public int getQuantity() {
+		return quantity;
+	}
+
+	public BigDecimal getUnitPrice() {
+		return unitPrice;
+	}
+
+	public String getStatus() {
+		return status;
+	}
+
+	public Instant getCreatedAt() {
+		return createdAt;
+	}
 }

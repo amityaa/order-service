@@ -19,6 +19,8 @@
 - Spring Data JPA configured with `spring.jpa.hibernate.ddl-auto=validate`.
 - Mapped the existing `orders` table as the `Order` JPA entity.
 - Added a Spring Data JPA repository for `Order` with a UUID ID type.
+- Added an opt-in PostgreSQL integration test for saving and retrieving an `Order` by UUID.
+- Implemented `POST /orders` and added Swagger UI support.
 
 ### Manually verified by the project owner
 
@@ -33,6 +35,8 @@
 - Hibernate initialized and the application started successfully.
 - Hibernate initialized with the `Order` entity mapped and reported no schema validation errors.
 - Spring found one JPA repository and the application started successfully.
+- The PostgreSQL integration test passed in IntelliJ, verifying that an `Order` can be saved and retrieved by UUID.
+- Verified `POST /orders` in Swagger UI and confirmed the created row in PostgreSQL.
 
 ## Migration rule
 
@@ -40,4 +44,4 @@ Applied Flyway migrations must remain unchanged. Make future schema changes in a
 
 ## Next task
 
-Verify that an `Order` can be saved to and retrieved from PostgreSQL.
+Propose `GET /orders/{id}`. Stop after the proposal.

@@ -2,9 +2,13 @@ package com.amit.orderlab.order_service;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.test.context.bean.override.mockito.MockitoBean;
 
 @SpringBootTest(properties = "spring.autoconfigure.exclude=org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration")
 class OrderServiceApplicationTests {
+
+	@MockitoBean
+	private OrderRepository orderRepository;
 
 	@Test
 	void contextLoads() {
